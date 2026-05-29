@@ -1,2 +1,4 @@
+import { vue } from '@adonisjs/eslint-config/vue'
 import { configApp } from '@adonisjs/eslint-config'
-export default configApp()
+
+export default configApp(...vue)

@@ -19,6 +19,7 @@ createInertiaApp({
     )
   },
   setup({ el, App, props, plugin }) {
+    /* eslint-disable vue/component-api-style */
     createApp({ render: () => h(TuyauProvider, { client }, { default: () => h(App, props) }) })
       .use(plugin)
       .mount(el)
